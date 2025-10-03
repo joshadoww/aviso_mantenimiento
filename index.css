@@ -17,8 +17,17 @@ body {
     max-width: 900px;
     width: 100%;
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
 }
 
+
+.logo {
+    width: 150px;
+    align-self: flex-end;
+    margin-bottom: 20px;
+}
 .content-wrapper {
     display: flex;
     align-items: center;
